@@ -1,6 +1,6 @@
 # Current solution structure
 
-Components: https://liveuml.com/view/5dbff294663178088afee666
+L2 Container view: https://liveuml.com/view/5dbff294663178088afee666
 
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
@@ -12,8 +12,8 @@ Orchestration:
 
 
 # Target solution architecture
-
-Components: https://liveuml.com/view/5dbff5cc663178088afee667
+L1 System context: https://liveuml.com/view/5dbffcff663178088afee668
+L2 Container view: https://liveuml.com/view/5dbff5cc663178088afee667
 
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
