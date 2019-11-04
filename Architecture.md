@@ -2,6 +2,12 @@
 
 Components: https://liveuml.com/view/5dbff294663178088afee666
 
+| Endpoint | Method | Parameters | Returns |
+|---|---|---|---|
+| searchResult| GET | searchTerm | result of search in DB |
+| addNewWord | POST | | new word added to DB |
+| editWord | POST | | edited word |
+
 Orchestration: 
 
 
