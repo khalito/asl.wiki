@@ -16,6 +16,8 @@ L1 System context: https://liveuml.com/view/5dbffcff663178088afee668
 
 L2 Container view: https://liveuml.com/view/5dbff5cc663178088afee667
 
+L3 Component view: https://liveuml.com/view/5dbffe00663178088afee669
+
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
 | /words | GET | searchTerm | result of search in DB |
