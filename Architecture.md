@@ -9,6 +9,14 @@ Orchestration:
 
 Components: https://liveuml.com/view/5dbff5cc663178088afee667
 
+| Endpoint | Method | Parameters | Returns |
+|---|---|---|---|
+| words | GET | searchTerm | result of search in DB |
+| words | POST | | new word added to DB |
+| word | GET | _id | specific word retrieved from DB |
+| word | POST | | edited word |
+
+
 Orchestration: 
 
 ![](https://liveuml.com/view/5dbff5cc663178088afee667)
