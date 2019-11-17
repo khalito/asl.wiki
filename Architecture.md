@@ -15,7 +15,6 @@ L4 Code view: https://liveuml.com/view/5dc000b3663178088afee66a
 | addWord | POST | | new word added to DB |
 | editWord | POST | | edited word |
 
-Orchestration: 
 
 
 # Target solution architecture
@@ -34,9 +33,7 @@ L3 Component view: https://liveuml.com/view/5dbffe00663178088afee669
 | /words/{_id} | POST | | edited word |
 
 
-Orchestration: 
-
-![](https://scharaf.ch/img/GitHub/orchestration.png)
+![Orchestration](https://liveuml.com/view/5dd1112b663178088afee71f)
 
 
 Page navigation:
