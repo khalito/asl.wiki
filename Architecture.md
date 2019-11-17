@@ -33,8 +33,4 @@ L3 Component view: https://liveuml.com/view/5dbffe00663178088afee669
 | /words/{_id} | POST | | edited word |
 
 
-![Orchestration](https://liveuml.com/view/5dd1112b663178088afee71f)
-
-
-Page navigation:
-
+[Orchestration](https://liveuml.com/view/5dd1112b663178088afee71f)
