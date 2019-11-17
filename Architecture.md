@@ -1,12 +1,12 @@
 # Current solution structure
 
-L1 System context: https://liveuml.com/view/5dbffcff663178088afee668
+[L1 System context](https://liveuml.com/view/5dbffcff663178088afee668)
 
-L2 Container view: https://liveuml.com/view/5dbff294663178088afee666
+[L2 Container view](https://liveuml.com/view/5dbff294663178088afee666)
 
-L3 Component view:
+[L3 Component view]
 
-L4 Code view: https://liveuml.com/view/5dc000b3663178088afee66a
+[L4 Code view](https://liveuml.com/view/5dc000b3663178088afee66a)
 
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
@@ -18,11 +18,11 @@ L4 Code view: https://liveuml.com/view/5dc000b3663178088afee66a
 
 
 # Target solution architecture
-L1 System context: https://liveuml.com/view/5dbffcff663178088afee668
+[L1 System context](https://liveuml.com/view/5dbffcff663178088afee668)
 
-L2 Container view: https://liveuml.com/view/5dbff5cc663178088afee667
+[L2 Container view](https://liveuml.com/view/5dbff5cc663178088afee667)
 
-L3 Component view: https://liveuml.com/view/5dbffe00663178088afee669
+[L3 Component view](https://liveuml.com/view/5dbffe00663178088afee669)
 
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
