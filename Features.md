@@ -24,4 +24,4 @@ Input: search term ("q")
 
 Output: Document(s)
 
-[Sequence diagramme]
+[Sequence diagramme](https://liveuml.com/view/5dd292f1663178088afee734)
