@@ -4,4 +4,5 @@ ASL stands for Arabic Source Locator. The dictionary  that lets you find the roo
 
 
 [Architecture](../wiki/Architecture)
-[Features]
+
+[Features](../wiki/Features)
