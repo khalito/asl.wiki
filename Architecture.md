@@ -24,6 +24,8 @@
 
 [L3 Component view](https://liveuml.com/view/5dd2668c663178088afee72d)
 
+[L4 Code view](https://liveuml.com/view/5dd26a01663178088afee72e)
+
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
 | / | GET | | home page with search and add forms |
