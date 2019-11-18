@@ -17,7 +17,7 @@ Input: wordID
 
 Output: Document
 
-[Sequence diagramme]
+[Sequence diagramme](https://liveuml.com/view/5dd29360663178088afee735)
 
 # Search for a word based on free keyword search
 Input: search term ("q")
