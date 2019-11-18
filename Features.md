@@ -11,3 +11,17 @@ Input: wordId, HTML form data
 Output: Updated document
 
 [Sequence diagramme](https://liveuml.com/view/5dd29032663178088afee733)
+
+# Show word based on its ID
+Input: wordID
+
+Output: Document
+
+[Sequence diagramme]
+
+# Search for a word based on free keyword search
+Input: search term ("q")
+
+Output: Document(s)
+
+[Sequence diagramme]
