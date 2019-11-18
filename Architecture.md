@@ -22,7 +22,7 @@
 
 [L2 Container view](https://liveuml.com/view/5dbff294663178088afee666)
 
-[L3 Component view](https://liveuml.com/view/5dbffe00663178088afee669)
+[L3 Component view](https://liveuml.com/view/5dd2668c663178088afee72d)
 
 | Endpoint | Method | Parameters | Returns |
 |---|---|---|---|
