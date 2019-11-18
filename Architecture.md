@@ -33,6 +33,3 @@
 | /words | POST | | new word added to DB |
 | /words/{_id} | GET | | specific word retrieved from DB |
 | /words/{_id} | POST | | edited word |
-
-
-[Orchestration](https://liveuml.com/view/5dd1112b663178088afee71f)
